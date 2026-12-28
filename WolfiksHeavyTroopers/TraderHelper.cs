@@ -58,7 +58,7 @@ class TraderHelper(MaskUtil maskUtil)
             if (!maskUtil.config.Items[maskName].quest_required) continue;
 
             string traderId = maskUtil.traderMap[maskUtil.config.Items[maskName].trader];
-            StringOrInt _traderId = new(traderId, null); // wtf is this
+            StringOrInt _traderId = new(traderId);
             // Add masks to Peacekeeper QuestAssort
             if (maskUtil.traderTable.TryGetValue(traderId, out var trader)) {
                 //logger.Success($"Adding {maskName} to Peacekeeper QuestAssort");
